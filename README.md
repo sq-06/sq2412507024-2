@@ -6,9 +6,9 @@
 
 ## 目录结构
 
-- ：业务后端（Express）
-- ：区块链底层与 P2P 节点实现
-- ：Vue 3 + Vite + Element Plus 前端页面
+- `backend/`：业务后端（Express）
+- `blockchaindemo/`：区块链底层与 P2P 节点实现
+- `frontend/`：Vue 3 + Vite + Element Plus 前端页面
 
 ## 运行方式
 
