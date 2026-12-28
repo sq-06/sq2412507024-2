@@ -1,16 +1,16 @@
 {
-  "name": "backend",
+  "name": "sq2412507024-backend",
   "version": "1.0.0",
-  "main": "index.js",
+  "description": "孙琦 2412507024 - 区块链溯源系统后端服务",
+  "main": "ceshiBackend.js",
   "scripts": {
-    "start": "node ./index.js",
-    "ceshi": "node ./ceshiBackend.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node ./ceshiBackend.js",
+    "dev": "node ./ceshiBackend.js",
+    "test": "echo \"No tests configured\" && exit 0"
   },
-  "keywords": [],
-  "author": "",
+  "author": "孙琦 (2412507024)",
   "license": "ISC",
-  "description": "",
+  "private": true,
   "dependencies": {
     "cors": "^2.8.6",
     "express": "^5.3.0",
