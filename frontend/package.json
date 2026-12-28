@@ -1,7 +1,7 @@
 {
-  "name": "frontend",
+  "name": "sq2412507024-frontend",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -17,5 +17,7 @@
   "devDependencies": {
     "@vitejs/plugin-vue": "^6.0.10",
     "vite": "^8.3.6"
-  }
+  },
+  "description": "孙琦 2412507024 - 自贸港跨境商品区块链溯源系统前端",
+  "author": "孙琦 (2412507024)"
 }
